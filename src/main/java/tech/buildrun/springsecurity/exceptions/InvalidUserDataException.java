@@ -1,0 +1,8 @@
+package tech.buildrun.springsecurity.exceptions;
+
+public class InvalidUserDataException extends RuntimeException {
+    public InvalidUserDataException(String message) {
+        super(message);
+    }
+}
+
